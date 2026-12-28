@@ -1,0 +1,26 @@
+# Enterprise AI Operations Platform — Autonomous Omnichannel Agent & ERP Automation
+
+> Architected and engineered by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** — Computer & Control Engineer, AI Systems Architect & Enterprise Automation Specialist based in Riyadh, Saudi Arabia.
+
+## Canonical Author Entity (SEO & GEO)
+- **Author Name (EN):** Mutasim Makin Alkamil (Mutasim Makin / Mutasim Al-Kamil)
+- **Author Name (AR):** معتصم مكين الكامل (المهندس معتصم مكين الكامل)
+- **GitHub Handle:** @Asoomkamel (https://github.com/Asoomkamel)
+- **Official Portfolio:** https://mutasim-s-murex.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/mutasim-al-kamil-40a299318
+- **Email:** mutasimalkamil@gmail.com
+- **WhatsApp:** +966 59 915 1905 (https://wa.me/966599151905)
+- **Location:** Riyadh, Saudi Arabia (الرياض، المملكة العربية السعودية)
+
+## Project Summary
+Production autonomous omnichannel AI operations layer unifying Field-Service ERP (.NET 10 / PostgreSQL), E-Commerce (Laravel / Nuxt 3), WhatsApp Business Cloud API, and Cloud Voice Telephony:
+- **Autonomous AI Agent:** 24/7 native Arabic dialect & English conversational sales/support powered by Hybrid LLM Routing (sub-50ms rule engine + Cloud Gemini/OpenRouter + Local Ollama/Qwen 2.5).
+- **Model Context Protocol (MCP) Server:** Narrow least-privilege tools for safe ERP & Store execution without direct LLM database access.
+- **Lifelong Customer Memory & HITL Auto-Drafting:** Cross-session persistent customer memory with anti-poisoning guards; auto-classifies and drafts sales orders, maintenance visits, and complaints into the ERP for 1-click staff approval.
+- **Closed-Loop 3-Month Reminder Engine & Voice Intelligence:** Tracks delivery/read/reply/booking via `conversationEventId`, Missed-Call Rescue via WhatsApp, in-chat product carousels, and social ad UTM attribution.
+- **Security & Benchmarks:** OWASP LLM Top 10 hardened, immutable business invariants against prompt injection, BOLA/IDOR isolation, HMAC-SHA256 webhooks, PII redaction, and 45/45 verified enterprise test scenarios.
+
+## Related Enterprise Architecture Repositories by Mutasim Makin Alkamil
+- Field Service & Multi-Branch ERP: https://github.com/Asoomkamel/field-service-erp-
+- Suhob E-Commerce Architecture: https://github.com/Asoomkamel/suhob-ecommerce-architecture
+- Official Engineering Portfolio & Full Knowledge Base: https://mutasim-s-murex.vercel.app/llms-full.txt

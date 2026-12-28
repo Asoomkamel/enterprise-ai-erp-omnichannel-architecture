@@ -1,6 +1,6 @@
 # دراسة حالة هندسية: منظومة الأتمتة والذكاء الاصطناعي لربط أنظمة الـ ERP والمتاجر الإلكترونية والواتساب
 
-> **ملخص تنفيذي وهندسي** — يوثّق هذا المستند المعمارية والإنجازات التقنية لمشروع تحوّل رقمي حقيقي يجمع بين **وكيل ذكاء اصطناعي مستقل (Autonomous AI Agent)**، و**نظام تخطيط موارد وخدمات ميدانية (Field-Service ERP)**، و**متجر إلكتروني**، و**منصة تواصل سحابية (WhatsApp Cloud API + المكالمات الصوتية)**. *(تم حجب كافة الأكواد المصدرية والبيانات الخاصة وأسماء الجهات حفاظاً على السرية التجارية).*
+> **ملخص تنفيذي وهندسي — إعداد وتنفيذ [المهندس معتصم مكين الكامل (Mutasim Makin Alkamil)](https://mutasim-s-murex.vercel.app/)** — يوثّق هذا المستند المعمارية والإنجازات التقنية لمشروع تحوّل رقمي حقيقي يجمع بين **وكيل ذكاء اصطناعي مستقل (Autonomous AI Agent)**، و**نظام تخطيط موارد وخدمات ميدانية (Field-Service ERP)**، و**متجر إلكتروني**، و**منصة تواصل سحابية (WhatsApp Cloud API + المكالمات الصوتية)**. *(تم حجب كافة الأكواد المصدرية والبيانات الخاصة وأسماء الجهات حفاظاً على السرية التجارية).*
 
 ---
 
@@ -49,7 +49,21 @@
 
 ---
 
-## المطوّر ومهندس المنظومة
+## سلسلة المنظومات المؤسسية المترابطة (للمهندس معتصم مكين الكامل)
 
-**عصام كامل (`@Asoomkamel`)** — مطوّر برمجيات ومهندس أنظمة ذكاء اصطناعي وأتمتة مؤسسية.
-- GitHub: [github.com/Asoomkamel](https://github.com/Asoomkamel)
+- **[منظومة الذكاء الاصطناعي وأتمتة الـ ERP والواتساب](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)** *(هذا المستودع)* — وكيل ذكاء اصطناعي مستقل، بروتوكول `MCP`، وتحصين `OWASP LLM Top 10`.
+- **[منظومة ERP لإدارة الصيانة الميدانية وتطبيق الفنيين](https://github.com/Asoomkamel/field-service-erp-)** — `.NET 10`, `PostgreSQL 18`, `React 18`, `React Native Offline-First`, `SignalR`.
+- **[معمارية متجر سُحب للتجارة الإلكترونية](https://github.com/Asoomkamel/suhob-ecommerce-architecture)** — `Nuxt 3 SSR`, `Laravel 10`, `Vue 3`, `MySQL 8`, 6+ بوابات دفع و`SEO/GEO`.
+- **[الموقع الرسمي والملف التعريفي الهندسي](https://mutasim-s-murex.vercel.app/)** — المشاريع الكاملة في الروبوتات (`MARS / ROS 2`)، الدرونز، الذكاء الاصطناعي، والأنظمة المدمجة.
+
+---
+
+## المطوّر ومهندس المنظومة | Author & Architect
+
+**المهندس معتصم مكين الكامل (Eng. Mutasim Makin Alkamil)** (`@Asoomkamel`) — مهندس حاسوب وتحكم، ومهندس أنظمة ذكاء اصطناعي وأتمتة مؤسسية وأمن تطبيقات (الرياض، المملكة العربية السعودية).
+
+- **الموقع الرسمي (Portfolio):** [mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app/)
+- **لينكدإن (LinkedIn):** [linkedin.com/in/mutasim-al-kamil-40a299318](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- **جيت هب (GitHub):** [github.com/Asoomkamel](https://github.com/Asoomkamel)
+- **البريد الإلكتروني:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- **واتساب مباشر:** [+966 59 915 1905](https://wa.me/966599151905)

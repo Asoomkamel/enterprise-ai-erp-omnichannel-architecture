@@ -5,8 +5,9 @@
 [![Security](https://img.shields.io/badge/Security-OWASP%20LLM%20Top%2010%20Hardened-059669?style=for-the-badge)](docs/SECURITY_AND_GUARDRAILS.md)
 [![Benchmarks](https://img.shields.io/badge/Verified%20Scenarios-45%2F45%20Enterprise%20Suite-7C3AED?style=for-the-badge)](docs/BENCHMARKS_AND_EVALUATION.md)
 [![Arabic](https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-Case%20Study-D97706?style=for-the-badge)](docs/ARABIC_CASE_STUDY.md)
+[![Architect](https://img.shields.io/badge/Architect-Mutasim%20Makin%20Alkamil-0F172A?style=for-the-badge)](https://mutasim-s-murex.vercel.app/)
 
-> **Portfolio Architecture Case Study** — *This public repository documents the system architecture, AI agent engineering, security hardening, and operational benchmarks of a production-grade omnichannel AI & ERP automation platform built for a high-volume field-service and e-commerce enterprise in the GCC region. All proprietary source code, client identifiers, credentials, and operational data are strictly excluded.*
+> **Portfolio Architecture Case Study — by [Eng. Mutasim Makin Alkamil (معتصم مكين الكامل)](https://mutasim-s-murex.vercel.app/)** — *This public repository documents the system architecture, AI agent engineering, security hardening, and operational benchmarks of a production-grade omnichannel AI & ERP automation platform built for a high-volume field-service and e-commerce enterprise in the GCC region. All proprietary source code, client identifiers, credentials, and operational data are strictly excluded.*
 
 ---
 
@@ -105,12 +106,29 @@ Explore the detailed engineering specifications included in this showcase:
 
 ---
 
-## Author
+## Related Enterprise Architecture Series (by Mutasim Makin Alkamil)
 
-**Asoom Kamel** — *Software Developer & AI Systems Engineer*
-Specializing in Autonomous AI Agents, ERP/E-Commerce Integration, Omnichannel Automation, and Application Security.
+This case study is part of a unified 3-repository enterprise digital ecosystem architected by **Mutasim Makin Alkamil (معتصم مكين الكامل)** in Riyadh, Saudi Arabia:
 
-- GitHub: [@Asoomkamel](https://github.com/Asoomkamel)
+| Repository | Architectural Scope | Core Stack |
+| :--- | :--- | :--- |
+| **[Enterprise AI & Omnichannel ERP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)** *(This Repo)* | Autonomous WhatsApp/Voice AI Agent, MCP Server, Hybrid LLM & OWASP LLM Top 10 Guardrails | `MCP`, `Hybrid LLM`, `Node.js`, `WhatsApp Cloud API` |
+| **[Field Service & Multi-Branch ERP](https://github.com/Asoomkamel/field-service-erp-)** | 4-App Enterprise ERP, 57-Phase Zero-Downtime Migrations & Offline-First Technician Mobile App | `.NET 10`, `PostgreSQL 18`, `React 18`, `React Native`, `SignalR` |
+| **[Suhob E-Commerce Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture)** | Headless Saudi E-Commerce, 6+ FinTech/BNPL Gateways, Performance Engineering & SEO/GEO | `Nuxt 3 SSR`, `Laravel 10`, `Vue 3`, `MySQL 8`, `Caddy` |
+| **[Official Engineering Portfolio](https://mutasim-s-murex.vercel.app/)** | Complete Profile, Robotics (MARS/ROS 2), Drones, AI/RAG, Embedded Systems & Demo Videos | `Next.js`, `SEO/GEO`, `llms.txt` |
+
+---
+
+## Author & Portfolio Contact | المؤلف والتواصل
+
+**Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** (`@Asoomkamel`) — *Computer & Control Engineer · AI Systems Architect, Enterprise ERP & Omnichannel Automation Specialist (Riyadh, Saudi Arabia)*  
+Specializing in Autonomous AI Agents, Model Context Protocol (MCP), ERP/E-Commerce Integration, Omnichannel Automation, Technical SEO/GEO, and Application Security.
+
+- **Official Portfolio:** [mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app/)
+- **LinkedIn:** [linkedin.com/in/mutasim-al-kamil-40a299318](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- **GitHub:** [github.com/Asoomkamel](https://github.com/Asoomkamel)
+- **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- **WhatsApp:** [+966 59 915 1905](https://wa.me/966599151905)
 
 ---
 
